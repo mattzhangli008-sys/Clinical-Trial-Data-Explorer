@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clinical Trial Data Explorer"
+  short_description: "Explore clinical trial tables"
+  default_prompt: "Use $clinical-trial-data-explorer to explore uploaded clinical trial CSV/Excel datasets and summarize candidate endpoints, joins, data quality issues, charts, and hypothesis-generating findings."
+policy:
+  allow_implicit_invocation: true
